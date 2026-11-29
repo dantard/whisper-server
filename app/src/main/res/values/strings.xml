@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Whisper Server</string>
+    <string name="record_voice">Record voice</string>
+    <string name="stop_recording">Stop recording</string>
+    <string name="connecting_service">Connecting to Whisper…</string>
+    <string name="ready_to_record">Ready to record</string>
+    <string name="recording_voice">Recording…</string>
+    <string name="finishing_recording">Finishing recording…</string>
+    <string name="transcribing_voice">Transcribing…</string>
+    <string name="transcription_complete">Transcription complete</string>
+    <string name="no_speech_detected">No speech detected. Try recording again.</string>
+    <string name="microphone_permission_needed">Allow microphone access to record voice.</string>
+    <string name="whisper_unavailable">The Whisper service is unavailable.</string>
+    <string name="recording_failed">Could not record audio. Check microphone access and try again.</string>
+    <string name="recording_empty">No audio was recorded. Try again.</string>
+    <string name="transcription_failed">Transcription failed. %1$s</string>
+    <string name="transcription_try_again">Try recording again.</string>
+    <string name="whisper_model">Whisper model</string>
+    <string name="model_base">Base FP16</string>
+    <string name="model_base_q5">Base Q5_1</string>
+    <string name="model_tiny_q5">Tiny Q5_1</string>
+    <string name="model_small_q5">Small Q5_1</string>
+    <string name="model_all">All models</string>
+    <string name="model_comparison_heading">%1$s (load %2$d ms, inference %3$.1f s)</string>
+    <string-array name="whisper_models">
+        <item>@string/model_base</item>
+        <item>@string/model_base_q5</item>
+        <item>@string/model_tiny_q5</item>
+        <item>@string/model_small_q5</item>
+        <item>@string/model_all</item>
+    </string-array>
+    <string name="transcription_language">Language</string>
+    <string name="language_spanish">Spanish</string>
+    <string name="language_auto">Auto-detect</string>
+    <string-array name="transcription_languages">
+        <item>@string/language_spanish</item>
+        <item>@string/language_auto</item>
+    </string-array>
+</resources>
